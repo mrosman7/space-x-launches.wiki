@@ -1,4 +1,4 @@
-# Space X Launches Take Home Assessment wiki
+# Space X Launches Application wiki
 
 ## Overview 
 This wiki provides information on the Space X application, it's requirements, user stories and timelines and blockers.
