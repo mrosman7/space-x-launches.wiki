@@ -27,9 +27,18 @@ This wiki provides information on the Space X application, it's requirements, us
 | Clean up and review code | 1 day | Review code and cleanup, add comments and refactor where necessary | Complete |
 
 
-## Notes/Blockers 
-### [Blocker] Handling State 
+## Notes, Blockers & Challenges 
+### [Challenge] Handling State 
+* Having experience in React and React Native I was fairly familiar with the idea of state, how to set state and update state.
+* In Angular V19 I was introduced to the concept of services -- which ended up being the way that I handled the state in my application.
+* I quickly realized that one of the main pros of creating state service was that accessing and updating app state throughout each of the components was much easier and much more intuitive than what I had experienced in React. 
+* I was able to call the Space X API, update the app state with the Launch info and access that state, or the state of single launches within the larger `Launch[]` in other components used to load image pages and popups. 
+
 ### [Blocker] Unit Tests
+* The unit tests framework that came with Angular V19 was with Jasmine and Karma. I am on a windows machine but use WSL, which meant that I needed to configure my application a little differently so that I could access the test report in Chrome headless 
+* The unit themselves in Karma were by far the biggest challenge for me. I attempted to break down these tests by building out my `setup`, `act`, `assert` sections
+* The main challenge with these unit tests was trying to understand how to set up the component and services tests with all of the dependencies, imports needed in order to compile the component. 
+* The testing frameworks I have worked with in the past (mainly JUnit) has 
 ### [Notes] `TODO` Tags
 * Throughout the codebase you will see a number of `TODO` comments where I have indicated tasks that I did not have time to complete. Some of these items were tagged with `TODO` because they did not seem necessary to the functionality of the application and others (for example, a number of unit tests) are requirements that should be completed at a later date.
 
