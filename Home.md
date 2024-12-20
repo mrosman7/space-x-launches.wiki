@@ -34,11 +34,13 @@ This wiki provides information on the Space X application, it's requirements, us
 * I quickly realized that one of the main pros of creating state service was that accessing and updating app state throughout each of the components was much easier and much more intuitive than what I had experienced in React. 
 * I was able to call the Space X API, update the app state with the Launch info and access that state, or the state of single launches within the larger `Launch[]` in other components used to load image pages and popups. 
 
-### [Blocker] Unit Tests
+### [Blocker/Challenge] Unit Tests
 * The unit tests framework that came with Angular V19 was with Jasmine and Karma. I am on a windows machine but use WSL, which meant that I needed to configure my application a little differently so that I could access the test report in Chrome headless 
 * The unit themselves in Karma were by far the biggest challenge for me. I attempted to break down these tests by building out my `setup`, `act`, `assert` sections
 * The main challenge with these unit tests was trying to understand how to set up the component and services tests with all of the dependencies, imports needed in order to compile the component. 
-* The testing frameworks I have worked with in the past (mainly JUnit) has 
+* The testing frameworks I have worked with in the past (mainly JUnit with Mockito) has helped me understand how to build out the tests with methods like `Mockito.verify(dependency).doSomething("input")`. However, it's very clear that this is simply something that I need and want more practice on. In languages I am familiar with testing is one of my favorite parts of coding! 
+* Another challenge I faced with unit tests was when to write them. The best practice is to adopt a test-driven development approach and write tests first. However, for this application I was learning as I went. I started from the bare bones application, played around with the application and built it up piece by piece. In a real world environment I would take the extra time during that process to understand the testing framework and allow those tests to *help me* build out the application, rather than trying to write much more complicated tests at the end. 
+
 ### [Notes] `TODO` Tags
 * Throughout the codebase you will see a number of `TODO` comments where I have indicated tasks that I did not have time to complete. Some of these items were tagged with `TODO` because they did not seem necessary to the functionality of the application and others (for example, a number of unit tests) are requirements that should be completed at a later date.
 
