@@ -26,6 +26,10 @@ This wiki provides information on the Space X application, it's requirements, us
 | Unit tests | 2 | Research and implement best practices for unit testing in Angular | Work in Progress |
 | Clean up and review code | 1 day | Review code and cleanup, add comments and refactor where necessary | Complete |
 
+##Learnings 
+* Angular
+* Better understanding of Typescript
+* Jasmine/Karma testing framework
 
 ## Notes, Blockers & Challenges 
 ### [Challenge] Handling State 
