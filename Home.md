@@ -8,6 +8,7 @@ This wiki provides information on the Space X application, it's requirements, us
 * User should be able to sort the launches by launch order
 * The user should be able to page through the results
 * The user should be able to click on the row to be given the option to view and navigate to populated media links (webcast, youtube, etc) provided in the API response
+* All components, services and their methods, inputs and outputs should be tested via unit testing 
 
 ## Working Backwards Plan
 | Task     | LOE(days)     | Notes               | Status |
