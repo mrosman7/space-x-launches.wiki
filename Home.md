@@ -45,7 +45,6 @@ This wiki provides information on the Space X application, it's requirements, us
 * Throughout the codebase you will see a number of `TODO` comments where I have indicated tasks that I did not have time to complete. Some of these items were tagged with `TODO` because they did not seem necessary to the functionality of the application and others (for example, a number of unit tests) are requirements that should be completed at a later date.
 * A majority of the `TODO` tags are for unit tests that I did not have time to complete. A goal of mine is to continue to learn this Jasmine/Karma testing framework and complete unit testing
 
-
 ## Stretch Goals
 * E2E testing - the main integration test would be between our service and the API 
 * Create functionality for users to create profiles, perhaps for the astronauts 
