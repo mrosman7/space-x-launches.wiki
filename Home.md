@@ -30,7 +30,7 @@ This wiki provides information on the Space X application, it's requirements, us
 ## Notes/Blockers 
 ### [Blocker] Handling State 
 ### [Blocker] Unit Tests
-### [Notes] Additional thoughts
+### [Notes] `TODO` Tags
 * Throughout the codebase you will see a number of `TODO` comments where I have indicated tasks that I did not have time to complete. Some of these items were tagged with `TODO` because they did not seem necessary to the functionality of the application and others (for example, a number of unit tests) are requirements that should be completed at a later date.
 
 
