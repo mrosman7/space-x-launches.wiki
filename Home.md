@@ -22,7 +22,8 @@ This wiki provides information on the Space X application, it's requirements, us
 | Creating API Service | < 1 | Adding API service to be used in Grid component to call SpaceX API. | Complete |
 | Call API via service | < 1 | Call SpaceX API via API service and format JSON response to fill Grid. | Complete  |
 | Popup components and learning Angular State | 2 | Users should be able to click on a row and view additional information. Research into this functionality will take <1 days. | Complete  |
-| Implement additional info component | 1 | Implement solution from above | Complete  |
+| Implement popup component & state management service | 1 | Implement solution from above | Complete  |
+| Create Images page | 1 | Create images page to render list of images for a particular launch | Complete  |
 | Unit tests | 2 | Research and implement best practices for unit testing in Angular | Work in Progress |
 | Clean up and review code | 1 day | Review code and cleanup, add comments and refactor where necessary | Complete |
 
