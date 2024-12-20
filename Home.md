@@ -23,7 +23,7 @@ This wiki provides information on the Space X application, it's requirements, us
 | Research Angular components for viewing additional info | < 1 | Users should be able to click on a row and view additional information. Research into this functionality will take <1 days. | Complete  |
 | Implement additional info component | 1 | Implement solution from above | Complete  |
 | Unit tests | 2 | Research and implement best practices for unit testing in Angular | Work in Progress |
-| Clean up and review code | 1 day | Review code and cleanup, add comments and refactor where necessary | Not yet started |
+| Clean up and review code | 1 day | Review code and cleanup, add comments and refactor where necessary | Complete |
 
 
 ## Notes/Blockers 
