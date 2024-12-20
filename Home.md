@@ -1,7 +1,7 @@
 # Space X Launches Application wiki
 
 ## Overview 
-This wiki provides information on the Space X application, it's requirements, user stories and timelines and blockers.
+This wiki provides information on the Space X application, it's requirements, user stories, timelines and blockers.
 
 ## User stories / requirements
 * User should be able to see a list SpaceX launches
