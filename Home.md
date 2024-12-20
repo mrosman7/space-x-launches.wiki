@@ -27,7 +27,7 @@ This wiki provides information on the Space X application, it's requirements, us
 | Clean up and review code | 1 day | Review code and cleanup, add comments and refactor where necessary | Complete |
 
 ## Learnings 
-* Angular
+* Angular and everything that comes with it!
 * Better understanding of Typescript
 * Jasmine/Karma testing framework
 
