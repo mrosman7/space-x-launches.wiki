@@ -27,9 +27,11 @@ This wiki provides information on the Space X application, it's requirements, us
 
 
 ## Notes/Blockers 
-* I am looking into/deciding if I should also create a Row component. As of 12/13 the JSON response from the API is being formatted into the Grid in the grid component itself. In previous applications I have made in React I will have a separate Row component that will be created for each object in the JSON response and then added to the Grid. However, with the AG Angular Grid this does not seem necessary.
+### [Blocker] Handling State 
+### [Blocker] Unit Tests
+
 
 ## Stretch Goals
-* Integration tests - the main integration test would be between our service and the API 
+* E2E testing - the main integration test would be between our service and the API 
 * Create functionality for users to create profiles, perhaps for the astronauts 
 * Integrate with database to store flight information for each astronaut
